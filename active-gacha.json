@@ -1,7 +1,7 @@
 {
     "server": "EmpireEx_2",
-    "officialClientSha256": "9d0aad0b1774cfaa592bae7747de490eb86d00b139f9ac69f1619da3eb3e9ab0",
-    "officialClientAsset": "https://empire-html5.goodgamestudios.com/default/dll/ggs.dll.1f38cd64732e9519fb9d.js",
+    "officialClientSha256": "16a3ec026e9cd8d32ae7cee8f11c084ea7cd003d60cadc683561039b6c0c6e97",
+    "officialClientAsset": "https://empire-html5.goodgamestudios.com/default/dll/ggs.dll.c3bc68b1afb25b995815.js",
     "clientSourceRepository": "gge-services/client-source",
     "clientSourceCommit": "0efcbfc7867f51b6feb2c14d458bb45241cd78ab",
     "clientSourceMatchesOfficial": false,
@@ -14,5 +14,5 @@
     "availableRankingIds": [
         80
     ],
-    "checkedAt": "2026-12-04T20:57:24+00:00"
+    "checkedAt": "2026-12-08T18:42:02+00:00"
 }

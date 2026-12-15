@@ -3,8 +3,8 @@
     "officialClientSha256": "16a3ec026e9cd8d32ae7cee8f11c084ea7cd003d60cadc683561039b6c0c6e97",
     "officialClientAsset": "https://empire-html5.goodgamestudios.com/default/dll/ggs.dll.c3bc68b1afb25b995815.js",
     "clientSourceRepository": "gge-services/client-source",
-    "clientSourceCommit": null,
-    "clientSourceMatchesOfficial": null,
+    "clientSourceCommit": "0efcbfc7867f51b6feb2c14d458bb45241cd78ab",
+    "clientSourceMatchesOfficial": false,
     "active": {
         "type": "DECO_GACHA",
         "eventId": 126,
@@ -14,5 +14,5 @@
     "availableRankingIds": [
         80
     ],
-    "checkedAt": "2026-12-14T14:24:39+00:00"
+    "checkedAt": "2026-12-15T14:05:51+00:00"
 }

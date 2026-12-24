@@ -3,8 +3,8 @@
     "officialClientSha256": "16a3ec026e9cd8d32ae7cee8f11c084ea7cd003d60cadc683561039b6c0c6e97",
     "officialClientAsset": "https://empire-html5.goodgamestudios.com/default/dll/ggs.dll.c3bc68b1afb25b995815.js",
     "clientSourceRepository": "gge-services/client-source",
-    "clientSourceCommit": "0efcbfc7867f51b6feb2c14d458bb45241cd78ab",
-    "clientSourceMatchesOfficial": false,
+    "clientSourceCommit": null,
+    "clientSourceMatchesOfficial": null,
     "active": {
         "type": "CHRISTMAS_GACHA",
         "eventId": 127,
@@ -15,5 +15,5 @@
         80,
         81
     ],
-    "checkedAt": "2026-12-23T13:58:31+00:00"
+    "checkedAt": "2026-12-24T06:18:39+00:00"
 }

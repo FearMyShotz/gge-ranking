@@ -6,14 +6,13 @@
     "clientSourceCommit": "0efcbfc7867f51b6feb2c14d458bb45241cd78ab",
     "clientSourceMatchesOfficial": false,
     "active": {
-        "type": "CHRISTMAS_GACHA",
-        "eventId": 127,
-        "rankingId": 81,
-        "key": "event_title_127"
+        "type": "DECO_GACHA",
+        "eventId": 126,
+        "rankingId": 80,
+        "key": "dialog_title_gachadeco2x2"
     },
     "availableRankingIds": [
-        80,
-        81
+        80
     ],
-    "checkedAt": "2026-12-25T06:21:01+00:00"
+    "checkedAt": "2026-12-25T18:47:18+00:00"
 }
